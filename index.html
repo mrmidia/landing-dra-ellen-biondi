@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Ellen Biondi · Endolaser & Gordura Localizada</title>
+<meta name="description" content="Referência em eliminação de gordura localizada com Endolaser no Rio de Janeiro e Angra dos Reis. Sem cirurgia, com método e segurança.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#241f1b;
+  --bg-2:#2c2621;
+  --bg-3:#332c26;
+  --espresso:#1c1815;
+  --gold:#c9a57e;
+  --gold-soft:#d8bd9c;
+  --cream:#f4ede4;
+  --muted:#b3a494;
+  --line:rgba(201,165,126,.22);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Jost',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:var(--sans);font-weight:300;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08}
+h2.section-title{font-size:clamp(30px,5vw,52px);text-align:center;margin:14px 0 8px}
+.section-sub{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 54px;font-size:15px}
+section{position:relative}
+
+/* ---------- Image slot placeholders ---------- */
+.slot{position:relative;overflow:hidden;background:linear-gradient(135deg,#3a322b,#2a241f);}
+.slot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.slot::after{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:18px;color:var(--gold-soft);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  background:repeating-linear-gradient(45deg,rgba(201,165,126,.05) 0 12px,transparent 12px 24px);
+  border:1px dashed var(--line)}
+.slot.filled::after{display:none}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:40px;font-family:var(--sans);
+  font-size:14px;font-weight:500;letter-spacing:.04em;cursor:pointer;transition:.25s;border:1px solid transparent}
+.btn-primary{background:var(--gold);color:#241f1b}
+.btn-primary:hover{background:var(--gold-soft);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--gold);color:var(--cream)}
+.btn-ghost:hover{background:rgba(201,165,126,.12)}
+.wa-ico{width:18px;height:18px;fill:currentColor}
+
+/* ---------- Nav ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s;padding:20px 0}
+header.scrolled{background:rgba(28,24,21,.92);backdrop-filter:blur(10px);padding:12px 0;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--serif);font-size:23px;letter-spacing:.02em}
+.brand span{color:var(--gold)}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:.2s}
+.nav-links a:hover{color:var(--cream)}
+.nav .btn{padding:11px 22px}
+.menu-btn{display:none;background:none;border:none;color:var(--cream);font-size:26px;cursor:pointer}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding-top:90px}
+.hero-copy .eyebrow{margin-bottom:22px;display:inline-block}
+.hero h1{font-size:clamp(40px,6vw,74px);margin-bottom:24px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{color:var(--muted);font-size:18px;max-width:480px;margin-bottom:14px}
+.hero .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold-soft);border:1px solid var(--line);padding:8px 16px;border-radius:30px;margin-bottom:34px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual .slot{aspect-ratio:3/4;border-radius:200px 200px 24px 24px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.hero-visual .float{position:absolute;bottom:26px;left:-26px;background:var(--espresso);border:1px solid var(--line);
+  border-radius:16px;padding:16px 22px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.hero-visual .float b{font-family:var(--serif);font-size:32px;color:var(--gold);display:block;line-height:1}
+.hero-visual .float small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Strip ---------- */
+.strip{background:var(--espresso);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:26px;padding:34px 28px}
+.strip .item{text-align:center}
+.strip .item b{font-family:var(--serif);font-size:40px;color:var(--gold);display:block;line-height:1}
+.strip .item small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Resultados / antes-depois ---------- */
+.resultados{padding:100px 0}
+.ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ba-card{background:var(--bg-2);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ba-imgs{display:grid;grid-template-columns:1fr 1fr}
+.ba-imgs .slot{aspect-ratio:1/1}
+.ba-imgs .slot:first-child{border-right:1px solid var(--line)}
+.ba-tag{position:absolute;top:10px;left:10px;z-index:2;background:rgba(28,24,21,.8);color:var(--gold-soft);
+  font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:5px 11px;border-radius:20px}
+.ba-foot{display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+.ba-foot span{font-size:13px;color:var(--muted)}
+.ba-foot em{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--cream)}
+.disc{text-align:center;color:var(--muted);font-size:12px;margin-top:30px;font-style:italic}
+
+/* ---------- Sobre ---------- */
+.sobre{padding:100px 0;background:var(--bg-2)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.sobre-visual .slot{aspect-ratio:4/5;border-radius:16px 16px 120px 16px}
+.sobre-copy h2{font-size:clamp(28px,4vw,46px);margin:16px 0 22px}
+.sobre-copy p{color:var(--muted);margin-bottom:18px;font-size:16px}
+.sobre-copy .sign{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--gold);margin-top:26px}
+.creds{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.cred{border:1px solid var(--line);border-radius:12px;padding:14px 18px;flex:1;min-width:140px}
+.cred b{font-family:var(--serif);font-size:26px;color:var(--gold);display:block;line-height:1}
+.cred small{font-size:12px;color:var(--muted);letter-spacing:.04em}
+
+/* ---------- Tratamentos ---------- */
+.trat{padding:100px 0}
+.trat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.trat-card{background:linear-gradient(160deg,var(--bg-3),var(--bg-2));border:1px solid var(--line);border-radius:18px;
+  padding:34px 32px;transition:.3s;position:relative;overflow:hidden}
+.trat-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.trat-card .num{font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.1em}
+.trat-card h3{font-size:28px;margin:10px 0 12px}
+.trat-card p{color:var(--muted);font-size:15px}
+
+/* ---------- Diferenciais ---------- */
+.dif{padding:90px 0;background:var(--espresso)}
+.dif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+.dif-item{text-align:center;padding:0 10px}
+.dif-item .ic{width:56px;height:56px;margin:0 auto 18px;border-radius:50%;border:1px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:var(--serif);font-size:24px}
+.dif-item h3{font-size:22px;margin-bottom:8px}
+.dif-item p{color:var(--muted);font-size:14px}
+
+/* ---------- FAQ ---------- */
+.faq{padding:100px 0}
+.faq-list{max-width:800px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:none;color:var(--cream);text-align:left;cursor:pointer;
+  padding:26px 0;font-family:var(--serif);font-size:22px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.faq-q .pl{color:var(--gold);font-size:24px;transition:.3s;flex-shrink:0}
+.faq-item.open .pl{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:15px}
+.faq-a p{padding:0 0 26px}
+
+/* ---------- CTA band ---------- */
+.cta{padding:110px 0;text-align:center;background:
+  linear-gradient(rgba(28,24,21,.86),rgba(28,24,21,.86)),radial-gradient(circle at 30% 20%,#4a3d31,#241f1b)}
+.cta h2{font-size:clamp(32px,5vw,56px);margin-bottom:18px}
+.cta h2 em{font-style:italic;color:var(--gold)}
+.cta p{color:var(--muted);max-width:520px;margin:0 auto 34px;font-size:17px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--espresso);border-top:1px solid var(--line);padding:64px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.foot-brand .brand{font-size:26px;margin-bottom:14px}
+.foot-brand p{color:var(--muted);font-size:14px;max-width:320px}
+.foot-col h4{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:500}
+.foot-col a,.foot-col p{display:block;color:var(--muted);font-size:14px;margin-bottom:10px;transition:.2s}
+.foot-col a:hover{color:var(--cream)}
+.foot-bottom{border-top:1px solid var(--line);margin-top:46px;padding-top:22px;text-align:center;color:var(--muted);font-size:12px}
+
+/* ---------- Float WhatsApp ---------- */
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:60;background:#25d366;color:#fff;width:58px;height:58px;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(37,211,102,.45);transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* ---------- Responsive ---------- */
+@media(max-width:900px){
+  .nav-links{position:fixed;inset:0 0 0 auto;width:75%;max-width:320px;background:var(--espresso);flex-direction:column;
+    justify-content:center;gap:28px;transform:translateX(100%);transition:.35s;border-left:1px solid var(--line);z-index:55}
+  .nav-links.open{transform:translateX(0)}
+  .menu-btn{display:block;z-index:56}
+  .hero{grid-template-columns:1fr;padding-top:120px;text-align:center;gap:44px}
+  .hero-cta{justify-content:center}
+  .hero .badge{margin-left:auto;margin-right:auto}
+  .hero p.lead{margin-left:auto;margin-right:auto}
+  .hero-visual{max-width:420px;margin:0 auto}
+  .sobre-grid{grid-template-columns:1fr;gap:40px}
+  .ba-grid{grid-template-columns:1fr}
+  .trat-grid{grid-template-columns:1fr}
+  .dif-grid{grid-template-columns:1fr;gap:34px}
+  .foot-grid{grid-template-columns:1fr;gap:34px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header id="header">
+  <div class="wrap nav">
+    <div class="brand">Dra. Ellen <span>Biondi</span></div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#sobre" onclick="closeMenu()">Sobre</a>
+      <a href="#resultados" onclick="closeMenu()">Resultados</a>
+      <a href="#tratamentos" onclick="closeMenu()">Tratamentos</a>
+      <a href="#faq" onclick="closeMenu()">Dúvidas</a>
+      <a class="btn btn-primary" href="https://wa.me/5521991999000?text=Oi!%20Vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20do%20Endolaser" target="_blank" rel="noopener" onclick="closeMenu()">
+        <svg class="wa-ico" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.2-8 8.2z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero wrap" id="topo">
+  <div class="hero-copy">
+    <span class="eyebrow">Endolaser · Rio de Janeiro & Angra dos Reis</span>
+    <h1>Elimine a gordura <em>localizada</em> com método e segurança.</h1>
+    <div class="badge">★ Certificação Internacional em Endolaser</div>
+    <p class="lead">Redução de medidas, contorno definido e pele firme — sem cirurgia, sem drama. A referência em gordura resistente para quem busca resultado real.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://wa.me/5521991999000?text=Oi!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20Endolaser" target="_blank" rel="noopener">
+        <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.2-8 8.2zm4.5-5.8c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/></svg>
+        Agendar minha avaliação
+      </a>
+      <a class="btn btn-ghost" href="#resultados">Ver resultados</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="slot" data-label="FOTO 1 · Dra. Ellen — terno caramelo em pé">
+      <img src="fotos/ellen-hero.jpg" alt="Dra. Ellen Biondi" onload="this.parentElement.classList.add('filled')" onerror="this.remove()">
+    </div>
+    <div class="float">
+      <b>18</b>
+      <small>anos de<br>experiência</small>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STRIP ===== -->
+<div class="strip">
+  <div class="wrap">
+    <div class="item"><b>18</b><small>anos de atuação</small></div>
+    <div class="item"><b>1</b><small>sessão por área</small></div>
+    <div class="item"><b>0</b><small>cirurgia · 0 drama</small></div>
+    <div class="item"><b>2</b><small>unidades · RJ & Angra</small></div>
+  </div>
+</div>
+
+<!-- ===== RESULTADOS (ANTES E DEPOIS) ===== -->
+<section class="resultados wrap" id="resultados">
+  <div style="text-align:center"><span class="eyebrow">Prova real</span></div>
+  <h2 class="section-title">Antes & Depois</h2>
+  <p class="section-sub">Resultados de quem tratou a gordura resistente com Endolaser. Contorno definido, medidas reduzidas e pele firme.</p>
+  <div class="ba-grid">
+    <div class="ba-card">
+      <div class="ba-imgs">
+        <div class="slot"><span class="ba-tag">Antes</span><img src="fotos/antes-1.jpg" alt="Antes" onload="this.parentElement.classList.add('filled')" onerror="this.remove()"></div>
+        <div class="slot"><span class="ba-tag">Depois</span><img src="fotos/depois-1.jpg" alt="Depois" onload="this.parentElement.classList.add('filled')" onerror="this.remove()"></div>
+      </div>
+      <div class="ba-foot"><em>Abdômen</em><span>1 sessão</span></div>
+    </div>
+    <div class="ba-card">
+      <div class="ba-imgs">
+        <div class="slot"><span class="ba-tag">Antes</span><img src="fotos/antes-2.jpg" alt="Antes" onload="this.parentElement.classList.add('filled')" onerror="this.remove()"></div>
+        <div class="slot"><span class="ba-tag">Depois</span><img src="fotos/depois-2.jpg" alt="Depois" onload="this.parentElement.classList.add('filled')" onerror="this.remove()"></div>
+      </div>
+      <div class="ba-foot"><em>Flancos</em><span>1 sessão</span></div>
+    </div>
+    <div class="ba-card">
+      <div class="ba-imgs">
+        <div class="slot"><span class="ba-tag">Antes</span><img src="fotos/antes-3.jpg" alt="Antes" onload="this.parentElement.classList.add('filled')" onerror="this.remove()"></div>
+        <div class="slot"><span class="ba-tag">Depois</span><img src="fotos/depois-3.jpg" alt="Depois" onload="this.parentElement.classList.add('filled')" onerror="this.remove()"></div>
+      </div>
+      <div class="ba-foot"><em>Papada</em><span>1 sessão</span></div>
+    </div>
+  </div>
+  <p class="disc">Imagens meramente ilustrativas. Resultados podem variar de acordo com cada organismo e avaliação individual.</p>
+</section>
+
+<!-- ===== SOBRE ===== -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-visual">
+      <div class="slot" data-label="FOTO 2 · Dra. Ellen — retrato (café / braços cruzados)">
+        <img src="fotos/ellen-sobre.jpg" alt="Dra. Ellen Biondi" onload="this.parentElement.classList.add('filled')" onerror="this.remove()">
+      </div>
+    </div>
+    <div class="sobre-copy">
+      <span class="eyebrow">Quem cuida de você</span>
+      <h2>Ajudo mulheres a eliminar gordura localizada com método e segurança.</h2>
+      <p>Há 18 anos, fisioterapeuta dermatofuncional. Uma das poucas profissionais do Brasil com <strong style="color:var(--cream)">Certificação Internacional em Endolaser</strong> — a tecnologia que transformou o tratamento da gordura resistente.</p>
+      <p>Hoje, atendo entre Rio de Janeiro e Angra dos Reis um público exigente que busca resultado real: redução de medidas, contorno definido e pele firme — sem cirurgia, sem drama.</p>
+      <div class="creds">
+        <div class="cred"><b>18</b><small>anos de dermatofuncional</small></div>
+        <div class="cred"><b>Int'l</b><small>Certificação em Endolaser</small></div>
+        <div class="cred"><b>RJ</b><small>Rio & Angra dos Reis</small></div>
+      </div>
+      <p class="sign">Dra. Ellen Biondi</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRATAMENTOS ===== -->
+<section class="trat wrap" id="tratamentos">
+  <div style="text-align:center"><span class="eyebrow">Formas de tratamento</span></div>
+  <h2 class="section-title">Como você pode ser atendida</h2>
+  <p class="section-sub">Cada área tem um protocolo individual, pensado para a gordura que não sai com dieta nem treino.</p>
+  <div class="trat-grid">
+    <div class="trat-card">
+      <span class="num">01</span>
+      <h3>Abdômen</h3>
+      <p>Eliminação de gordura no abdômen superior e inferior em uma única sessão.</p>
+    </div>
+    <div class="trat-card">
+      <span class="num">02</span>
+      <h3>Flancos & Culote</h3>
+      <p>Método individual para as áreas mais resistentes à dieta e ao treino.</p>
+    </div>
+    <div class="trat-card">
+      <span class="num">03</span>
+      <h3>Braços & Costas</h3>
+      <p>Tratamento da gordura interna do braço e das dobras nas costas.</p>
+    </div>
+    <div class="trat-card">
+      <span class="num">04</span>
+      <h3>Papada & Contorno</h3>
+      <p>Redefinição do contorno facial e retração de pele na papada.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DIFERENCIAIS ===== -->
+<section class="dif">
+  <div class="wrap">
+    <div style="text-align:center"><span class="eyebrow">Por que Endolaser</span></div>
+    <h2 class="section-title">Resultado real, sem sala de cirurgia</h2>
+    <div class="dif-grid">
+      <div class="dif-item">
+        <div class="ic">✦</div>
+        <h3>Sem cirurgia</h3>
+        <p>Procedimento minimamente invasivo, sem internação e com recuperação rápida.</p>
+      </div>
+      <div class="dif-item">
+        <div class="ic">✦</div>
+        <h3>Pele mais firme</h3>
+        <p>O laser trata a gordura e estimula a retração da pele no mesmo procedimento.</p>
+      </div>
+      <div class="dif-item">
+        <div class="ic">✦</div>
+        <h3>Especialista certificada</h3>
+        <p>18 anos de experiência e Certificação Internacional em Endolaser.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq wrap" id="faq">
+  <div style="text-align:center"><span class="eyebrow">Tire suas dúvidas</span></div>
+  <h2 class="section-title">Dúvidas frequentes</h2>
+  <div class="faq-list" style="margin-top:40px">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">O Endolaser dói?<span class="pl">+</span></button>
+      <div class="faq-a"><p>O procedimento é feito com anestesia local, então o desconforto é mínimo. A maioria das pacientes relata apenas uma leve sensação de pressão na região tratada.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Preciso de quantas sessões?<span class="pl">+</span></button>
+      <div class="faq-a"><p>Na maioria dos casos, a gordura de uma área é tratada em uma única sessão. O número exato é definido na avaliação individual, de acordo com a região e o volume de gordura.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Em quanto tempo vejo resultado?<span class="pl">+</span></button>
+      <div class="faq-a"><p>Os primeiros sinais aparecem já nas semanas seguintes, com o resultado se consolidando ao longo dos meses conforme a pele retrai e as medidas reduzem.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Como é a recuperação?<span class="pl">+</span></button>
+      <div class="faq-a"><p>A recuperação é rápida e sem cirurgia. Você recebe todas as orientações de pós-procedimento e retorna à sua rotina em poucos dias, seguindo o protocolo indicado.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">O Endolaser serve para emagrecer?<span class="pl">+</span></button>
+      <div class="faq-a"><p>Não. O Endolaser é indicado para gordura localizada e resistente — aquela que não sai com dieta e treino — com foco em contorno corporal, não em perda de peso.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Onde são feitos os atendimentos?<span class="pl">+</span></button>
+      <div class="faq-a"><p>Atendo em duas unidades: Rio de Janeiro · RJ e Angra dos Reis · RJ. Você escolhe a mais próxima ao falar comigo pelo WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta">
+  <div class="wrap">
+    <span class="eyebrow">Sua avaliação começa aqui</span>
+    <h2>Pronta para tratar a gordura que <em>insiste em ficar?</em></h2>
+    <p>Fale comigo pelo WhatsApp, conte sua queixa e receba um plano de tratamento sob medida — com método e segurança.</p>
+    <a class="btn btn-primary" href="https://wa.me/5521991999000?text=Oi!%20Vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20do%20Endolaser" target="_blank" rel="noopener">
+      <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.2-8 8.2zm4.5-5.8c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/></svg>
+      Falar no WhatsApp agora
+    </a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="brand">Dra. Ellen <span style="color:var(--gold)">Biondi</span></div>
+      <p>Endolaser · Gordura Localizada. Atendimento clínico em Rio de Janeiro e Angra dos Reis. Referência em eliminação de gordura localizada com Endolaser — sem cirurgia.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Unidades</h4>
+      <p>Rio de Janeiro · RJ</p>
+      <p>Angra dos Reis · RJ</p>
+    </div>
+    <div class="foot-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5521991999000?text=Oi!%20Vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20do%20Endolaser" target="_blank" rel="noopener">+55 21 99199-9000</a>
+      <a href="https://www.instagram.com/draellenbiondi/" target="_blank" rel="noopener">@draellenbiondi</a>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Dra. Ellen Biondi · Todos os direitos reservados.</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5521991999000?text=Oi!%20Vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20do%20Endolaser" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.2-8 8.2zm4.5-5.8c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+const header=document.getElementById('header');
+window.addEventListener('scroll',()=>{header.classList.toggle('scrolled',window.scrollY>40)});
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
+function closeMenu(){document.getElementById('navLinks').classList.remove('open')}
+function toggleFaq(btn){
+  const item=btn.parentElement, a=btn.nextElementSibling, open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight=null});
+  if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px'}
+}
+</script>
+</body>
+</html>
